@@ -63,13 +63,17 @@ aspirelearn-APP/
 
 ## Installation & Run
 
-### Frontend:
+### Frontend + Backend:
+
+Frontend:
+
 ```bash
 cd frontend
 npm install
 npm start
 
-### Backend:
+Backend:
+
 cd backend
 mvn spring-boot:run
 
