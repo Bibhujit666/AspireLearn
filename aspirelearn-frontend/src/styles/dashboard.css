@@ -1,0 +1,206 @@
+/* ===== GLOBAL ===== */
+* {
+    box-sizing: border-box;
+}
+
+body {
+    margin: 0;
+    font-family: "Segoe UI", Arial, sans-serif;
+    background: #f5f6fa;
+    color: #222;
+}
+
+/* ===== LAYOUT ===== */
+.container {
+    display: flex;
+}
+
+/* ===== SIDEBAR  ===== */
+.sidebar {
+    width: 220px;
+    height: 100vh;
+
+    /*  NEW GRADIENT (YOUR CHOICE) */
+    background: linear-gradient(to bottom, #6a11cb, #2575fc);
+
+    color: white;
+    padding: 25px 20px;
+
+    position: fixed;
+    display: flex;
+    flex-direction: column;
+}
+
+/* LOGO */
+.sidebar h2 {
+    margin-bottom: 35px;
+    font-size: 22px;
+    font-weight: 600;
+}
+
+/* MENU */
+.sidebar ul {
+    list-style: none;
+    padding: 0;
+}
+
+/* MENU ITEM */
+.sidebar li {
+    margin: 12px 0;
+    padding: 10px;
+    cursor: pointer;
+    transition: 0.3s;
+    font-size: 15px;
+
+    display: flex;
+    align-items: center;
+    gap: 12px;
+
+    border-radius: 8px;
+}
+
+/* HOVER EFFECT */
+.sidebar li:hover {
+    background: rgba(255, 255, 255, 0.2);
+    transform: translateX(6px);
+}
+
+/* ===== MAIN ===== */
+.main {
+    margin-left: 220px;
+    flex: 1;
+    padding: 30px;
+}
+
+/* ===== NAVBAR ===== */
+.navbar {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin-bottom: 30px;
+}
+
+/* SEARCH */
+.navbar input {
+    padding: 10px 12px;
+    border-radius: 8px;
+    border: 1px solid #ddd;
+    width: 250px;
+    outline: none;
+    transition: 0.2s;
+}
+
+.navbar input:focus {
+    border-color: #6a11cb;
+}
+
+/* ===== TITLE ===== */
+h2 {
+    margin-bottom: 20px;
+    font-size: 24px;
+}
+
+/* ===== GRID ===== */
+.grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(260px, 1fr));
+    gap: 25px;
+}
+
+/* ===== CARD ===== */
+.card {
+    background: #ffffff;
+    border-radius: 14px;
+    overflow: hidden;
+    box-shadow: 0 6px 16px rgba(0, 0, 0, 0.08);
+    transition: 0.3s;
+}
+
+.card:hover {
+    transform: translateY(-6px);
+}
+
+/* ===== IMAGE ===== */
+.card-img {
+    width: 100%;
+    height: 150px;
+    object-fit: cover;
+}
+
+/* ===== CONTENT ===== */
+.card-content {
+    padding: 16px;
+}
+
+.card-title {
+    font-size: 18px;
+    font-weight: 600;
+    margin: 0;
+}
+
+.card-desc {
+    font-size: 14px;
+    color: #555;
+    margin: 10px 0;
+}
+
+/* ===== FOOTER ===== */
+.card-footer {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+/* ===== PRICE ===== */
+.price {
+    font-weight: bold;
+    color: #6a11cb;
+    font-size: 16px;
+}
+
+/* ===== BUTTONS ===== */
+.enroll-btn {
+    background: linear-gradient(90deg, #6a11cb, #2575fc);
+    color: white;
+    border: none;
+    padding: 7px 14px;
+    border-radius: 8px;
+    cursor: pointer;
+    transition: 0.3s;
+}
+
+.enroll-btn:hover {
+    opacity: 0.9;
+}
+
+/* START BUTTON */
+.start-btn {
+    background: green;
+    color: white;
+    border: none;
+    padding: 7px 14px;
+    border-radius: 8px;
+    cursor: pointer;
+}
+
+/* ===== VIDEO PLAYER ===== */
+.video-overlay {
+    position: fixed;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+
+    background: rgba(0,0,0,0.7);
+
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.video-box {
+    background: white;
+    padding: 20px;
+    border-radius: 10px;
+    width: 60%;
+}

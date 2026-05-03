@@ -1,0 +1,13 @@
+# node
+node_modules/
+build/
+
+# java
+target/
+*.class
+
+# env
+.env
+
+# logs
+*.log
